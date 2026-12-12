@@ -1,11 +1,15 @@
-## Projeto Dio
-Neste projeto contem uma conta terminal de um banco.
+# Projeto Java — Trilha Java Básico (DIO)
 
-## Linguagem utilizada
--Java
+Este projeto foi desenvolvido durante a trilha de Java Básico da Digital Innovation One (DIO), como parte das atividades práticas de aprendizado da linguagem.
 
-## Conteúdo
-Conta de banco que informa o valor disponivel para saque. 
+## 🛠️ Tecnologia utilizada
 
-## Objetivo
-Estudo, pratica e solução para um Bootcamp.
+- **Java**
+
+## 💻 Sobre o projeto
+
+Aplicação de uma conta bancária executada no terminal, que apresenta informações da conta e permite consultar o valor disponível para saque.
+
+## 🎯 Objetivo
+
+Praticar os fundamentos da linguagem Java por meio do desenvolvimento de uma aplicação simples, aplicando os conhecimentos adquiridos durante o Bootcamp.
